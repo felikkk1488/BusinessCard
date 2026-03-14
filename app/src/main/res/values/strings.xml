@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Business card</string>
+    <string name="full_name">Иванов Иван Иванович</string>
+    <string name="title">Android Developer</string>
+    <string name="phone">+7 (999) 123 45 67</string>
+    <string name="social">ivanov_dev</string>
+    <string name="email">ivan.ivanov@example.com</string>
+    <string name="profile_photo_description">Profile photo</string>
+</resources>
